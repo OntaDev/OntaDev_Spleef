@@ -1,0 +1,37 @@
+modes:
+  duel: {seconds: 180, first-ring: 60, ring-period: 15, warning: 5, minimum-floor: 3}
+  ffa: {seconds: 180, first-ring: 60, ring-period: 15, warning: 5, minimum-floor: 3}
+  teams: {seconds: 180, first-ring: 60, ring-period: 15, warning: 5, minimum-floor: 3}
+  one-vs-many: {seconds: 180, first-ring: 60, ring-period: 15, warning: 5, minimum-floor: 3}
+  ranked: {seconds: 180, first-ring: 60, ring-period: 15, warning: 5, minimum-floor: 3}
+season: default
+celebration-seconds: 5
+# Отображаемые названия по ID арены. Редактор сохраняет их сюда.
+arena-names: {}
+
+arenas: {}
+# Поместите .schem в plugins/OntaDev_Spleef/arenas.
+# После изменения файла или настройки арены выполните /spleef admin reload <арена>.
+# Замените arenas: {} списком арен, например разверните блок ниже.
+# Координаты floor, eliminate-y и спавнов относительны offset.
+# arenas:
+#   glacier:
+#     schematic: arenas/glacier.schem
+#     description: ["Снежная площадка над лавой.", "Ломайте снег под ногами соперника."]
+#     revision: 1
+#     enabled: true
+#     offset: {x: 0, y: 64, z: 0}
+#     floor: {min-x: 0, max-x: 19, min-z: 0, max-z: 19, y: 0}
+#     # Секунды до первого сужения, между сужениями и длительность предупреждения.
+#     # Пропущенные значения берутся из настроек режима.
+#     shrink: {first-ring: 45, ring-period: 12, warning: 4}
+#     eliminate-y: -5
+#     materials: [SNOW_BLOCK]
+#     layouts:
+#       duel-2:
+#         mode: duel
+#         players: 2
+#         spawns: {alpha: [a], bravo: [b]}
+#     spawns:
+#       a: {x: 3.5, y: 1, z: 3.5, yaw: 0, pitch: 0}
+#       b: {x: 16.5, y: 1, z: 16.5, yaw: 180, pitch: 0}

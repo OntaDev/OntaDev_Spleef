@@ -1,0 +1,15 @@
+name: OntaDev_Spleef
+version: '${version}'
+
+main: com.ontadev.spleef.OntaDev_Spleef
+api-version: '1.16'
+load: POSTWORLD
+depend: [OntaDev_Libs]
+softdepend: [ProtocolLib]
+commands:
+  spleef:
+    description: Spleef
+    usage: /spleef [join <режим> [арена] | leave | top | party | map | admin]
+permissions:
+  spleef.admin:
+    default: op

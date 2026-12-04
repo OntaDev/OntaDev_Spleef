@@ -1,0 +1,62 @@
+# Перечитать изменения: /spleef admin messages reload
+# Цвета: <aqua>, <#FFAA66>. Значения: <outcome>, <arena_name> (название), <arena> (ID), <mode>, <snow>.
+# Строки с <place> и <winners> пропускаются, если места или победителей нет.
+# В ranked доступны <before>, <after>, <delta> и <delta_color>.
+# Пустой label скрывает кнопку. Команды повтора и новой игры подставляет плагин.
+
+# <seconds> — оставшиеся секунды, <side> — сторона игрока. Ключ '0' — начало матча.
+countdown:
+  subtitle: '<side>'
+  start-subtitle: ''
+  titles:
+    '5': '<#FFBD45><seconds>'
+    '4': '<#FFA93B><seconds>'
+    '3': '<#FF8F2B><seconds>'
+    '2': '<#FF7025><seconds>'
+    '1': '<#FF5225><seconds>'
+    '0': '<#55E6A5>Старт!'
+
+casual:
+  outcomes:
+    win: '<#55E6A5>Победа!'
+    loss: '<#FF766D>Поражение'
+    draw: '<#FFD16B>Ничья'
+  lines:
+    - '<#355974>━━━━━━━━━━━━━━━━━━━━━━━━'
+    - '<#8BDFFF><b>SPLEEF</b> <dark_gray>· <b><outcome>'
+    - '<gray>Арена <dark_gray>· <white><arena_name>'
+    - ''
+    - '<gray>Место <dark_gray>· <white>#<place>'
+    - '<gray>Победители <dark_gray>· <#FFD16B><winners>'
+    - '<gray>Сломано блоков снега <dark_gray>· <white><snow>'
+    - '<#355974>━━━━━━━━━━━━━━━━━━━━━━━━'
+  buttons:
+    repeat:
+      label: '<#FFD16B>[Повторить]'
+      hover: '<gray>Матч на той же арене'
+    new-game:
+      label: '<#55E6A5>[Новая игра]'
+      hover: '<gray>Новая игра на случайной арене'
+
+ranked:
+  outcomes:
+    win: '<#55E6A5>Победа!'
+    loss: '<#FF766D>Поражение'
+    draw: '<#FFD16B>Ничья'
+  lines:
+    - '<#355974>━━━━━━━━━━━━━━━━━━━━━━━━'
+    - '<#8BDFFF><b>РЕЙТИНГОВАЯ ДУЭЛЬ</b> <dark_gray>· <b><outcome>'
+    - '<gray>Арена <dark_gray>· <white><arena_name>'
+    - ''
+    - '<gray>Победители <dark_gray>· <#FFD16B><winners>'
+    - '<gray>Сломано блоков снега <dark_gray>· <white><snow>'
+    - '<gray>Рейтинг <dark_gray>· <gray><before> <dark_gray>→ <white><b><after></b> <delta_color>(<delta>)'
+    - '<#355974>━━━━━━━━━━━━━━━━━━━━━━━━'
+  rating-unavailable: '<#FFAA66>Рейтинг не удалось обновить.'
+  buttons:
+    repeat:
+      label: '<#FFD16B>[Повторить]'
+      hover: '<gray>Рейтинговая дуэль на той же арене'
+    new-game:
+      label: '<#55E6A5>[Новая игра]'
+      hover: '<gray>Новая рейтинговая дуэль'

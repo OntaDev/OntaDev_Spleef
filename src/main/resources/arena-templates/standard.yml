@@ -1,0 +1,38 @@
+description:
+- Стандартная арена
+floor:
+  min-z: 2
+  max-z: 16
+  y: 20
+  min-x: 2
+  max-x: 16
+eliminate-y: 1.0
+materials:
+- SNOW_BLOCK
+spawns:
+  a:
+    z: 9.463421598838458
+    pitch: 10.798833
+    yaw: 92.24701
+    x: 16.409597987652567
+    y: 21.0
+  b:
+    z: 9.612140736576045
+    pitch: 3.1486707
+    yaw: 270.3009
+    x: 2.483073083935108
+    y: 21.0
+layouts:
+  duel-2:
+    players: 2
+    mode: duel
+    spawns:
+      alpha:
+      - a
+      bravo:
+      - b
+offset:
+  x: -2
+  y: 59
+  z: -2
+enabled: true

@@ -1,0 +1,76 @@
+# Слоты главного меню идут слева направо, сверху вниз: 0–53.
+# После изменений: /spleef admin menu reload
+titles:
+  main: 'Spleef'
+  search: 'Поиск матча'
+  arenas: 'Арены'
+  modes: 'Режимы Spleef'
+  top: 'Рейтинг дуэлей'
+  profile: 'Профиль Spleef'
+  manage: 'Управление аренами'
+  admin: 'Редактор карт'
+  kit: 'Комплект для матча'
+  celebration: 'Празднование победы'
+  editor: 'Редактор спавнов и карты'
+  discard-map: 'Выйти без сохранения?'
+
+main:
+  background:
+    enabled: true
+    material: LIGHT_GRAY_STAINED_GLASS_PANE
+  frame:
+    enabled: true
+    base: BLUE_STAINED_GLASS_PANE
+    trail: CYAN_STAINED_GLASS_PANE
+    highlight: LIGHT_BLUE_STAINED_GLASS_PANE
+  animation:
+    opening: true
+    period-ticks: 5
+    snow:
+      enabled: true
+      material: SNOWBALL
+      trail-material: WHITE_STAINED_GLASS_PANE
+      count: 4
+  buttons:
+    # Цвета задаются тегами, например <aqua>. <mode> подставляет выбранный режим.
+    quick:
+      slot: 13
+      material: EMERALD
+      pulse-material: EMERALD_BLOCK
+      name: '<green>Быстрая игра'
+      lore: ['<gray>Встать в очередь.']
+    ranked:
+      slot: 15
+      material: DIAMOND_SWORD
+      name: '<gold>Рейтинговая дуэль'
+      lore: ['<gray>Искать соперника и сыграть на рейтинг.']
+    mode:
+      slot: 20
+      material: COMPASS
+      name: '<aqua>Режим игры'
+      lore: ['<gray>Сейчас: <white><mode>']
+    arenas:
+      slot: 22
+      material: MAP
+      name: '<aqua>Выбор арены'
+      lore: ['<gray>Посмотреть выбранные карты.']
+    top:
+      slot: 24
+      material: GOLD_INGOT
+      name: '<gold>Таблица рейтинга'
+      lore: ['<gray>Посмотреть таблицу самых лучших игроков']
+    profile:
+      slot: 31
+      material: PLAYER_HEAD
+      name: '<aqua>Профиль'
+      lore: ['<gray>Посмотреть статистику и настроить звуки.']
+    search:
+      slot: 40
+      material: CLOCK
+      name: '<yellow>Поиск матча'
+      lore: ['<gray>Проверить состояние текущего поиска.']
+    admin:
+      slot: 49
+      material: COMMAND_BLOCK
+      name: '<aqua>Управление аренами'
+      lore: ['<gray>Создать, изменить или обновить арену.', ' ', '<white>Видно только админам']
